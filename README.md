@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz O 303](previewimage.png)
 
+## History
+
+Mercedes-Benz presented the **O 303** at the Paris Motor Show in 1974. Its predecessor, the O 302, had handled everything from local routes to international tours. By the mid-1970s the O 305 was established in city service, leaving the new O 303 to concentrate on the needs of coach operators and their passengers.
+
+The designers at Mannheim developed a modular body that could be built in seven lengths on six wheelbases. This gave a small excursion operator and a company running full-size holiday coaches access to the same family of mechanical components. Large-displacement V engines supplied the power.
+
+In 1979 Mercedes-Benz expanded the range with the raised-floor RHS and the high-deck RHD. Lifting the passenger deck improved the view from the seats and created space below for the suitcases that accompanied a coachload of people on a long continental tour. The O 303 remained in production until 1992.
+
 ## Installation
 
 1. [Download 900000303.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-O303/raw/refs/heads/main/production/900000303.zip).
