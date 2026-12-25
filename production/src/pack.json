@@ -1,0 +1,41 @@
+{
+  "pack": "O303",
+  "id": "900000303",
+  "repo": "Mercedes-Benz-O303",
+  "vehicles": {
+    "bm301_o303_touring_coach": {
+      "name": "Mercedes-Benz O 303 (301) - Touring Coach",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz O 303 (301) - Touring Coach\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 123",
+        "$RESOURCE_CAPACITY 56",
+        "$MOVEMENT_POWER_KW 188",
+        "$MOVEMENT_EMPTY_WEIGHT 10",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1975 1983",
+        "$COUNTRY 39005"
+      ],
+      "count": 5,
+      "speed": 123.0,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "tags": [
+    "0"
+  ],
+  "title": "Mercedes-Benz O 303",
+  "note": "A high-floor touring coach with a deep split windscreen, long twin flank stripes, a bank of underfloor luggage doors, twin headlamps, a recessed grille and a roof air unit. The five paint selections share the same panel layout.",
+  "gears": 6,
+  "rpm": 24
+}
