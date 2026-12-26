@@ -1,0 +1,33 @@
+{
+  "kind": "bus",
+  "map": {
+    "bm301_o303_touring_coach": "o303"
+  },
+  "profiles": {
+    "o303": {
+      "side": [
+        106,
+        99,
+        24,
+        89,
+        26,
+        67,
+        32,
+        60,
+        45,
+        59,
+        207,
+        59,
+        215,
+        60,
+        217,
+        70,
+        218,
+        94
+      ],
+      "references": [
+        "https://www.turbosquid.com/3d-models/mercedes-benz-o-303-3d-2010157"
+      ]
+    }
+  }
+}

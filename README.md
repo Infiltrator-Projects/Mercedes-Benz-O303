@@ -14,8 +14,8 @@ In 1979 Mercedes-Benz expanded the range with the raised-floor RHS and the high-
 
 ## Installation
 
-1. [Download 900000303.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-O303/raw/refs/heads/main/production/900000303.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000303.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-O303/raw/refs/heads/main/production/900000303.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000303/workshopconfig.ini`.
 
 ## Vehicles

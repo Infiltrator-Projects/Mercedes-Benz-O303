@@ -262,7 +262,7 @@ def wheels():
     group='body'
 
 
-def construct(key,v,level):
+def base_shape(key,v,level):
     global group,far,groups
     group='body';groups=defaultdict(list);far=level!='main'
     shell();fittings();wheels()
@@ -280,3 +280,7 @@ def construct(key,v,level):
 def fittings_ini(key,v):
     dz=.48 if classic else .63
     return [f'$LIGHT_FORWARD {d*.953:.4f} 0.94 {5.511+dz:.4f}' for d in (-1,1)]+[f'$LIGHT_BACKWARD {d*1.089:.4f} 0.96 {-5.47-dz:.4f}' for d in (-1,1)]+[f'$PARTICLE_MOVEMENT vehicle_medium 0.742 0.256 {-5.49-dz:.4f}']
+
+def construct(k, v, level):
+    from refit import refit
+    return refit(k, level, base_shape(k, v, level))
